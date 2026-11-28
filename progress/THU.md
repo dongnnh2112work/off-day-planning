@@ -2,6 +2,20 @@
 
 Làm cho: Thư (Art & Social)
 
+## 2026-11-28
+- Đã xong:
+  - Hoàn thành Demo v6 (27–28/11): [demo-v6/](THU/demo-v6/), [danh sách trang](THU/demo-v6-danh-sach-trang.md), [screenshots-v6/](THU/screenshots-v6/)
+  - Vẽ wireframe UI mới trên Figma (OFFDAY-DEMO-UXUI, 25 màn): nền trắng, line đen, font Quicksand Bold, logo draft "offday"
+  - Tự vẽ 12 con vật line art thay bộ icon Colourbox; demo 6 không còn ảnh trả phí. Bộ đếm vẫn để x/45, các con còn lại vẽ sau
+  - Đổi flow: mở demo vào thẳng "Quét mã lần 1"; quét NFC vào thẳng bảng vẽ 60 giây, có nút Gợi ý hiện hình mờ 30%; "Chọn chuồng" đổi thành "Thư viện" (chọn con vật là được dẫn đường tới chuồng); bỏ màn tưởng niệm Mimi và lưới bộ sưu tập; danh hiệu dùng chung "Vị thần tốc độ", khung huy hiệu để trống
+  - Đổi sang map line art Hai vẽ theo Thư chốt, zoom và kéo được, đường đi màu đen
+  - Showcase: vẽ lại nét rồi chạy 1 trong 3 motion (nhún, xoay 360° loạn xạ, trái phải), có hiệu ứng chúc mừng dạng line đen
+  - Recap: map chạy lại đường đi và hiện các con đã vẽ; carousel bộ sưu tập tự chạy và lướt tay được; màn danh hiệu. Cả 3 màn tải được ảnh và video, nút quay lại để chơi tiếp mà vẫn giữ dữ liệu
+  - Demo chạy được trên điện thoại (toàn màn hình; chạm ô "Đã đến nơi!" thay cho Enter trên máy tính)
+- Đang làm: vẽ các con vật còn lại (hiện 12/45); phối hợp với social plan của Nhi
+- Kế tiếp: lên bản MVP
+- Vướng / rủi ro: chưa có
+
 ## 2026-11-18
 - Đã xong:
   - Họp 16/11: team chốt chọn idea của Thư (Submit Your Drawing) cho dự án, Nhi phụ trách social plan

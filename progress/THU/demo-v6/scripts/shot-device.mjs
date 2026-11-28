@@ -1,0 +1,12 @@
+import puppeteer from 'puppeteer-core';
+import path from 'path'; import fs from 'fs'; import { pathToFileURL } from 'url';
+const root = '/workspace/offday-demo-v6', out = path.join(root, 'screenshots'); const url = pathToFileURL(path.join(root, 'index.html')).href;
+const browser = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
+const page = await browser.newPage(); await page.setViewport({ width: 1440, height: 1000, deviceScaleFactor: 1 });
+const sleep = ms => new Promise(r => setTimeout(r, ms)); page.on('pageerror', e => console.log('PAGEERROR', e.message));
+const S = async n => { await page.screenshot({ path: path.join(out, 'desktop-mockup-' + n + '.png') }); console.log('SHOT', n); };
+await page.goto(url + '?reset&seed=12'); await sleep(900); await S('01-map');
+await page.evaluate(() => window.__OFFDAY__.openRecapMap()); await sleep(8500); await S('02-recap-map-con-vat');
+await page.evaluate(() => window.__OFFDAY__.openBadge()); await sleep(1500); await S('03-huy-hieu-khong-ve-ban-do');
+await page.goto(url + '?reset'); await sleep(900); await S('00-quet-ma-lan-1');
+await browser.close();
