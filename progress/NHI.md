@@ -2,6 +2,10 @@
 
 Làm cho: Nhi (Art & Social)
 
+## 2026-11-28
+- To-do list: [Google Sheet](https://docs.google.com/spreadsheets/d/1LPfojHkqTataonKvjXyOAzqSH7YOzBBunMPOn4IHUE8/edit?gid=1013863800#gid=1013863800)
+  - Lưu ý: chỉ xem trang **To-do list**, các trang khác không phải nội dung để xem
+
 ## 2026-11-13
 - Đã xong: bảng rủi ro NFC tại Thảo Cầm Viên, bảng rủi ro social khi launch, và đề xuất phương án launch Threads cho Submit Your Drawing.
   - [Rủi ro NFC](NHI/research/2026-11-13_rui-ro-nfc-tcv.md)
