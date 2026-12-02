@@ -4,6 +4,7 @@ Làm cho: Nhi (Art & Social)
 
 ## 2026-12-02
 - Team đã chốt (28/11) account Threads là account thương hiệu mang tên sản phẩm Off Day, chi tiết trong [research/2026-11-13_de-xuat-launch-threads.md](NHI/research/2026-11-13_de-xuat-launch-threads.md).
+- Kế tiếp: copy content story theo cuốn sách vào thứ 2 7/12; lập danh sách cần chụp cho buổi TCV CN 6/12; chuyển qua vẽ phụ Thư; phần plan social chuyển cho Đông.
 
 ## 2026-11-28
 - To-do list: [Google Sheet](https://docs.google.com/spreadsheets/d/1LPfojHkqTataonKvjXyOAzqSH7YOzBBunMPOn4IHUE8/edit?gid=1013863800#gid=1013863800)
