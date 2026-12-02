@@ -14,3 +14,15 @@
 - Khảo sát khi tìm từ khoá "Dev Game", "Gaming Threads" và cộng đồng "Game Dev" (37,9K thành viên) cho thấy account cá nhân nhận nhiều tương tác và dễ viral hơn account của studio/team. **Cần chốt:** thêm link nguồn.
 - Caption thường ngắn gọn, dễ hiểu hoặc có hook thú vị.
 - Có kèm video showcase.
+
+## Chốt phương án account social (Threads) – Off Day
+
+> Ngày 28/11/2026, team đã chốt phương án account thương hiệu (tên sản phẩm).
+
+| Tiêu chí | Nội dung |
+|---|---|
+| Loại account | Account thương hiệu, lấy luôn tên sản phẩm Off Day |
+| Vị thế với TCV | Không đề cập Thảo Cầm Viên có cho phép hay không |
+| Người đứng sau | Một nhóm nhỏ các bạn trẻ 20–23 tuổi, học tech và mê sáng tạo |
+| Tone & voice | Trẻ trung, hài hước, thú vị, gần gũi |
+| Mục tiêu | PR sản phẩm và giới thiệu tính năng |
