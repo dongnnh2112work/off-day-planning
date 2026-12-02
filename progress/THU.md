@@ -2,6 +2,10 @@
 
 Làm cho: Thư (Art & Social)
 
+## 2026-12-02
+- Đã xong: WIREFRAME v2 trên Figma (24 màn, 5 hàng): [tổng hợp](THU/wireframe-v2-tong-hop.md), [ảnh ghép](THU/wireframe-v2/contact-sheet.png)
+- Kế tiếp: sửa các chỗ chưa khớp (Profile, Hướng dẫn 1, bộ đếm 1/12 và 1/45, tên màn badge, placeholder map/recap/thư viện)
+
 ## 2026-11-28
 - Đã xong:
   - Hoàn thành Demo v6 (27–28/11): [demo-v6/](THU/demo-v6/), [danh sách trang](THU/demo-v6-danh-sach-trang.md), [screenshots-v6/](THU/screenshots-v6/)
