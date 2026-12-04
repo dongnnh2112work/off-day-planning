@@ -4,6 +4,9 @@ Làm cho: Anh Triết (Technical)
 
 <!-- Mục mới ở trên cùng -->
 
+## 2026-12-04
+- Kế tiếp (họp 4/12): sửa phần vẽ cho zoom to ra để user dễ vẽ. CN 6/12 ở TCV lấy điểm GPS các chuồng và tìm cách tracking GPS realtime.
+
 ## 2026-11-28
 - Đã xong:
   - MVP Phase 1 (B2C + B2B) trên repo [PNCTriet/taptap](https://github.com/PNCTriet/taptap), merge main ngày 10/11: [PR #9](https://github.com/PNCTriet/taptap/pull/9), sửa build production [PR #10](https://github.com/PNCTriet/taptap/pull/10)

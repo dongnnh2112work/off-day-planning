@@ -2,6 +2,9 @@
 
 Làm cho: Thư (Art & Social)
 
+## 2026-12-04 (họp)
+- Kế tiếp (họp 4/12): tính lại design map để các hình không đè lên nhau; thêm trang profile; motion intro OFF DAY dẫn qua visual story. CN 6/12 check lại vị trí các chuồng có khớp map không.
+
 ## 2026-12-04
 - Đã xong: Demo v7 (bản sửa vòng 2, UI theo wireframe v2): [demo-v7/](THU/demo-v7/), [ảnh ghép màn](THU/screenshots-v7/contact-sheet-after2-360x780.png), [ảnh tải xuống](THU/screenshots-v7/exports-sheet.png)
   - Link demo 7 dùng được mọi lúc: [mở demo](https://rawcdn.githack.com/dongnnh2112work/off-day-planning/cf813deb21ce7f4b8a3458429475daa6669b2242/progress/THU/demo-v7/index.html) (lần đầu mở sẽ hiện màn "One more step", bấm "Open the page" để vào demo)
