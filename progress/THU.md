@@ -8,6 +8,7 @@ Làm cho: Thư (Art & Social)
   - Figma: [OFFDAY-DEMO-UXUI](https://www.figma.com/design/GPVk9tGnthdWWEzf7R5dAK/OFFDAY-DEMO-UXUI?node-id=0-1), section [WIREFRAME v2](https://www.figma.com/design/GPVk9tGnthdWWEzf7R5dAK/OFFDAY-DEMO-UXUI?node-id=211-71)
   - Cùng flow demo 6, map mới; con chưa vẽ hiện hình gợi ý mờ 15%, vẽ xong hiện hình người dùng vẽ; bộ đếm 1/12; confetti bằng bộ hình của Thư; tự nhận diện điện thoại hay máy tính.
   - Vòng 2 sửa 7 điểm: nét bút 12px, khoảng trắng dưới map, showcase to hơn 20%, recap map nằm trong khung, canh giữa box tải xuống, ảnh tải xuống theo v2, vị trí nút ở màn danh hiệu.
+- Đã xong: Demo recap: [demo-recap/](THU/demo-recap/), [Bộ sưu tập các chuồng bạn đã vẽ](THU/demo-recap/bo-suu-tap-chuong.jpg), [Hành trình của bạn](THU/demo-recap/hanh-trinh.jpg), [video 1](THU/demo-recap/demo-recap-1.mp4), [video 2](THU/demo-recap/demo-recap-2.mp4)
 
 ## 2026-12-02
 - Đã xong: WIREFRAME v2 trên Figma (24 màn, 5 hàng): [tổng hợp](THU/wireframe-v2-tong-hop.md), [ảnh ghép](THU/wireframe-v2/contact-sheet.png)
