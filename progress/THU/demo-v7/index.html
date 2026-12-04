@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Off Day">
+<meta name="format-detection" content="telephone=no">
+<title>Off Day · demo 7</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="v2.css">
+</head>
+<body>
+<div id="stage">
+<div id="device">
+<i class="hw hw-action"></i><i class="hw hw-vup"></i><i class="hw hw-vdn"></i><i class="hw hw-pwr"></i>
+<div id="phone">
+
+  <!-- ============ DRAW (Quét mã lần 1 + Hướng dẫn + Artboard) ============ -->
+  <section class="screen" id="scr-draw">
+    <img class="logo" id="drawLogo" alt="offday">
+    <div class="timebar" id="timeBar"><img class="v2 bg" src="assets/v2/timebar.svg" alt=""><span class="tb-num" id="tbNum">1:00</span><span class="tb-track"><i id="tbFill"></i></span></div>
+    <div class="frame" id="drawFrame"><img class="v2 bg" src="assets/v2/board.svg" alt="">
+      <span class="fr-count" id="drawCount">1/12</span>
+      <span class="fr-name" id="drawName">Hươu cao cổ</span>
+      <button class="fr-bulb" id="btnHint" aria-label="Gợi ý"><img src="assets/v2/bulb.svg" alt=""></button>
+      <div class="hint-box" id="hintBox"><img id="hintImg" alt=""></div>
+      <canvas id="drawCanvas"></canvas>
+      <div class="tools">
+        <button class="tool" id="toolUndo" aria-label="Hoàn tác"><img src="assets/v2/undo.svg" alt=""></button>
+        <button class="tool sel" id="toolPen" aria-label="Bút vẽ"><img src="assets/v2/pen_sel.svg" alt=""></button>
+        <button class="tool" id="toolEraser" aria-label="Tẩy"><img src="assets/v2/eraser.svg" alt=""></button>
+      </div>
+    </div>
+    <button class="pill done" id="btnCheck">Hoàn thành</button>
+    <!-- coach / first-scan overlay -->
+    <div class="coach hidden" id="coach">
+      <div class="coach-dim" id="coachDim"></div><div class="spot hidden" id="coachSpot"></div><img class="v2 coach-blob hidden" src="assets/v2/coach_blob.svg" alt="" id="coachBlob"><img class="v2 coach-ic hidden" id="coachIcon" alt="">
+      <div class="coach-card" id="coachCard"><img class="v2 bg" src="assets/v2/coach_card.svg" alt="">
+        <div class="dots" id="coachDots"></div>
+        <p class="coach-text" id="coachText"></p>
+        <div class="coach-btns"><button class="link" id="coachSkip">Bỏ qua</button><button class="pill sm" id="coachNext">Tiếp tục</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULT / SHOWCASE ============ -->
+  <section class="screen" id="scr-result">
+    <img class="logo" id="resLogo" alt="offday">
+    <h1 class="res-name" id="resName"></h1>
+    <span class="res-count" id="resCount"></span>
+    <div class="res-art" id="resArt"></div>
+    <svg class="rays" id="rays" viewBox="0 0 402 874" aria-hidden="true"></svg><div class="confetti" id="confetti" aria-hidden="true"></div>
+    <div class="res-fact" id="resFact"></div>
+    <button class="pill cta done" id="resNext">Tiếp tục</button>
+  </section>
+
+  <!-- ============ LOGIN ============ -->
+  <section class="screen" id="scr-login">
+    <img class="login-logo" id="loginLogo" alt="offday">
+    <div class="login-card"><img class="v2 bg" src="assets/v2/login_card.svg" alt=""><p>Đăng nhập để vào map</p><button class="pill gbtn" id="btnGoogle">Đăng nhập với Google</button></div>
+  </section>
+
+  <!-- ============ MAP ============ -->
+  <section class="screen" id="scr-map">
+    <div class="map-vp" id="mapVp">
+      <div class="map-world" id="mapWorld">
+        <img id="mapBg" alt="">
+        <svg id="mapSvg" viewBox="0 0 1715 1085"></svg>
+        <div id="mapMarkers"></div>
+        <div id="userLoc"><i></i></div>
+      </div>
+    </div>
+    <img class="logo map-logo" id="mapLogo" alt="offday">
+    <button class="map-fab lib" id="btnLib"><img class="v2 bg" src="assets/v2/fab_lib.svg" alt=""><img src="assets/v2/ic_lib.svg" class="ic" alt=""><b id="libCount">1/12</b></button>
+    <button class="map-fab loc" id="btnLocate" aria-label="Vị trí của tôi"><img class="v2 bg" src="assets/v2/fab_loc.svg" alt=""><img src="assets/v2/ic_loc.svg" class="ic" alt=""></button>
+    <div class="near" id="nearPill"><img class="v2 bg" src="assets/v2/near.svg" alt=""><b id="nearT1">Gần bạn nhất</b><span id="nearT2"></span></div>
+    <button class="pill finish" id="btnFinish">Hoàn thành hành trình</button>
+    <div class="toast hidden" id="toast"></div>
+
+    <!-- Thư viện -->
+    <div class="modal-dim hidden" id="libDim"></div>
+    <div class="lib-card hidden" id="libCard"><img class="v2 bg" src="assets/v2/lib_card.svg" alt="">
+      <div class="lib-head"><span class="lib-count" id="libHeadCount">1/12</span><h2>Thư viện của bạn</h2><button class="x" id="libClose" aria-label="Đóng"><img class="v2 bg" src="assets/v2/lib_close_bg.svg" alt=""><img class="xi" src="assets/v2/ic_close.svg" alt=""></button></div>
+      <div class="lib-grid" id="libGrid"></div>
+    </div>
+    <!-- Directions sheet (Map 2) -->
+    <div class="dir-sheet hidden" id="dirSheet"><img class="v2 bg" src="assets/v2/sheet.svg" alt="">
+      <button class="x" id="dirClose" aria-label="Đóng"><img class="v2 bg" src="assets/v2/sheet_close_bg.svg" alt=""><img class="xi" src="assets/v2/ic_close2.svg" alt=""></button>
+      <h2 id="dirName">Chuồng</h2>
+      <div class="dir-info"><div>Khoảng cách: <span id="dirDist"></span></div><div>Thời gian: <span id="dirTime"></span></div></div>
+      <button class="pill dirgo" id="dirGo">Dẫn đường <img src="assets/v2/ic_nearme.svg" alt=""></button>
+    </div>
+    <!-- Confirm finish -->
+    <div class="modal-dim hidden" id="cfDim"></div>
+    <div class="confirm hidden" id="cfCard"><img class="v2 bg" src="assets/v2/confirm_card.svg" alt="">
+      <p>Bạn muốn<br>hoàn thành hành trình</p>
+      <div class="coach-btns"><button class="link" id="cfBack">Quay lại</button><button class="pill sm" id="cfOk">Xác nhận</button></div>
+    </div>
+  </section>
+
+  <!-- ============ RECAP MAP ============ -->
+  <section class="screen" id="scr-recap-map">
+    <img class="logo" id="rmLogo" alt="offday">
+    <h1 class="rc-title" id="rmTitle">Hành trình của bạn</h1>
+    <div class="stats"><img class="v2 bg" src="assets/v2/stats.svg" alt=""><div><small>Đã đi</small><b id="stKm">0 km</b></div><div><small>Thời gian</small><b id="stTime">0:00:00</b></div><div><small>Chuồng</small><b id="stCount">0/12</b></div></div>
+    <div class="rm-frame" id="rmFrame"><img class="v2 bg" src="assets/v2/rm_frame.svg" alt=""><svg id="rmSvg"></svg></div>
+    <div class="foot3"><button class="ic" id="rmReplay" aria-label="Phát lại"><img src="assets/v2/ic_replay.svg" alt=""></button><button class="pill cta2" id="rmNext">Tiếp tục</button><button class="ic" id="rmDl" aria-label="Tải xuống"><img src="assets/v2/ic_download.svg" alt=""></button></div>
+  </section>
+
+  <!-- ============ RECAP SHOWCASE (carousel) ============ -->
+  <section class="screen" id="scr-recap-show">
+    <img class="logo" id="rsLogo" alt="offday">
+    <h1 class="rc-title two">Bộ sưu tập<br>các chuồng bạn đã vẽ</h1>
+    <div class="car-stage" id="carStage"></div>
+    <button class="car-arrow l" id="carPrev" aria-label="Trước">&#8249;</button><button class="car-arrow r" id="carNext" aria-label="Sau">&#8250;</button>
+    <div class="car-dots" id="carDots"></div>
+    <div class="car-name" id="carName"></div>
+    <div class="car-count" id="carCount"></div>
+    <div class="foot3"><button class="ic" id="rsReplay" aria-label="Phát lại"><img src="assets/v2/ic_replay.svg" alt=""></button><button class="pill cta2" id="rsNext">Tiếp tục</button><button class="ic" id="rsDl" aria-label="Tải xuống"><img src="assets/v2/ic_download.svg" alt=""></button></div>
+  </section>
+
+  <!-- ============ BADGE ============ -->
+  <section class="screen" id="scr-badge">
+    <img class="logo" id="bgLogo" alt="offday">
+    <div class="b-are">Bạn là</div>
+    <div class="b-name"><input id="nameInput" type="text" maxlength="24" spellcheck="false" aria-label="Tên của bạn"><i></i></div>
+    <div class="b-frame" id="badgeFrame"></div>
+    <div class="b-title">Vị thần tốc độ</div>
+    <div class="b-desc">Bạn chỉ cần 15 giây để vẽ hoàn thiện một con vật</div>
+    <div class="b-foot"><button class="ic" id="bgReplay" aria-label="Phát lại"><img src="assets/v2/ic_replay.svg" alt=""></button><button class="ic" id="bgDl" aria-label="Tải xuống"><img src="assets/v2/ic_download.svg" alt=""></button></div>
+  </section>
+
+  <!-- download overlay (shared) -->
+  <div class="modal-dim hidden" id="dlDim"></div>
+  <div class="dl-card hidden" id="dlCard"><img class="v2 bg" src="assets/v2/dl_card.svg" alt="">
+    <p>Định dạng tải xuống</p>
+    <div class="dl-row">
+      <button class="dl-btn" id="dlVideo"><span class="sq"><img src="assets/v2/ic_video.svg" alt=""></span><b>Video.mp4</b></button>
+      <button class="dl-btn" id="dlPhoto"><span class="sq"><img src="assets/v2/ic_photo.svg" alt=""></span><b>Ảnh.jpeg</b></button>
+    </div>
+  </div>
+  <div class="progress hidden" id="vidProg"><div><p id="vidProgT">Đang tạo video…</p><span><i id="vidProgBar"></i></span></div></div>
+</div>
+<div class="mock-ui island"><i></i></div>
+<div class="mock-ui statusbar"><b>9:41</b><span><svg width="19" height="12" viewBox="0 0 19 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg width="17" height="12" viewBox="0 0 17 12"><path d="M8.5 2.3c2.3 0 4.4.9 6 2.4l1.1-1.2A10.4 10.4 0 0 0 8.5.6C5.8.6 3.3 1.6 1.4 3.5l1.1 1.2a8.7 8.7 0 0 1 6-2.4zm0 3.6c1.3 0 2.5.5 3.4 1.3l1.1-1.2a7 7 0 0 0-9 0l1.1 1.2c.9-.8 2.1-1.3 3.4-1.3zm0 3.5c.6 0 1.1.2 1.5.6L8.5 12 7 10c.4-.4.9-.6 1.5-.6z"/></svg><svg width="28" height="13" viewBox="0 0 28 13"><rect x=".5" y=".5" width="23" height="12" rx="3.8" fill="none" stroke="#111" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2.5"/><path d="M25 4.4v4.2c.9-.3 1.6-1.2 1.6-2.1s-.7-1.8-1.6-2.1z" opacity=".45"/></svg></span></div>
+<div class="mock-ui homebar"></div>
+</div>
+</div>
+<script src="config7.js"></script>
+<script src="animals-data.js"></script>
+<script src="map-data.js"></script>
+<script src="path-graph.js"></script>
+<script src="confetti-data.js"></script>
+<script src="v2-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
