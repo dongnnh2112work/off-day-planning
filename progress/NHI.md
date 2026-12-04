@@ -2,6 +2,11 @@
 
 Làm cho: Nhi (Art & Social)
 
+## 2026-12-04
+- Đã xong: list quay chụp cho buổi đi thực tế Thảo Cầm Viên CN 6/12 (12 chuồng thú, 9 điểm check-in, cảnh quan, động vật làm content, vị trí đặt NFC, nhật ký thực địa): [todo-offline-06-12.md](NHI/todo-offline-06-12.md)
+- Bản gốc trên Google Sheet, tab TO-DO LIST OFFLINE: [link](https://docs.google.com/spreadsheets/d/1LPfojHkqTataonKvjXyOAzqSH7YOzBBunMPOn4IHUE8/edit?gid=831894047#gid=831894047)
+- Kế tiếp: đi TCV CN 6/12 test 2 option vẽ đường và vẽ hình; lọc source và up lên Drive; viết copy story theo cuốn sách thứ 2 7/12.
+
 ## 2026-12-02
 - Team đã chốt (28/11) account Threads là account thương hiệu mang tên sản phẩm Off Day, chi tiết trong [research/2026-11-13_de-xuat-launch-threads.md](NHI/research/2026-11-13_de-xuat-launch-threads.md).
 - Kế tiếp: copy content story theo cuốn sách vào thứ 2 7/12; lập danh sách cần chụp cho buổi TCV CN 6/12; chuyển qua vẽ phụ Thư; phần plan social chuyển cho Đông.
