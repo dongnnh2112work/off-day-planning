@@ -2,6 +2,12 @@
 
 Làm cho: Thư (Art & Social)
 
+## 2026-12-04
+- Đã xong: Demo v7 (bản sửa vòng 2, UI theo wireframe v2): [demo-v7/](THU/demo-v7/), [ảnh ghép màn](THU/screenshots-v7/contact-sheet-after2-360x780.png), [ảnh tải xuống](THU/screenshots-v7/exports-sheet.png)
+  - Link demo 7 dùng được mọi lúc: [mở demo](https://rawcdn.githack.com/dongnnh2112work/off-day-planning/cf813deb21ce7f4b8a3458429475daa6669b2242/progress/THU/demo-v7/index.html) (lần đầu mở sẽ hiện màn "One more step", bấm "Open the page" để vào demo)
+  - Cùng flow demo 6, map mới; con chưa vẽ hiện hình gợi ý mờ 15%, vẽ xong hiện hình người dùng vẽ; bộ đếm 1/12; confetti bằng bộ hình của Thư; tự nhận diện điện thoại hay máy tính.
+  - Vòng 2 sửa 7 điểm: nét bút 12px, khoảng trắng dưới map, showcase to hơn 20%, recap map nằm trong khung, canh giữa box tải xuống, ảnh tải xuống theo v2, vị trí nút ở màn danh hiệu.
+
 ## 2026-12-02
 - Đã xong: WIREFRAME v2 trên Figma (24 màn, 5 hàng): [tổng hợp](THU/wireframe-v2-tong-hop.md), [ảnh ghép](THU/wireframe-v2/contact-sheet.png)
 - Kế tiếp: sửa các chỗ chưa khớp (Profile, Hướng dẫn 1, bộ đếm 1/12 và 1/45, tên màn badge, placeholder map/recap/thư viện)
