@@ -1,6 +1,17 @@
 # OFF DAY · Kế hoạch 8 tuần từ 21/12/2026 đến 14/02/2027
 
-> **Đề xuất của Đông · Chưa chốt.** Team cần ngồi lại thảo luận về lịch triển khai, phương án Pilot 02 và tiêu chí đánh giá trước khi quyết định.
+## Đông gửi team trước buổi họp chiều 17/12/2026
+
+Hôm qua mình vẫn băn khoăn nhất một chuyện sau lần thử đầu tiên. **Nếu đã có một tấm ảnh ưng ý ở trạm đầu, vì sao người chơi muốn đi tiếp?** Chiều nay mình muốn cùng team bàn các phương án dưới đây. Cả giải pháp lẫn lịch 8 tuần đều là đề xuất của mình, team chưa chốt.
+
+| Điều mình muốn bàn | Mình đề xuất thử |
+|---|---|
+| Vẽ cả con vật trên điện thoại khá khó. Chuyển sang vẽ lên ảnh có còn vui và đủ khác nhau giữa từng người? | Để mỗi người tự chụp, tự vẽ lên ảnh của mình. Cho xem hai cách vẽ khác nhau trên cùng một ảnh và gợi ý mở nếu người chơi bí ý tưởng. |
+| Sau trạm đầu, người chơi có biết đi đâu, có gì mới và sẽ nhận được gì? | Cho lưu ảnh ngay, hé lộ thử thách kế tiếp, chỉ vị trí NFC và cho xem trước nhật ký cá nhân ghép từ 3 ảnh. |
+| Làm sao biết khách dừng vì hết hứng hay vì khó tìm trạm? | Thử 3 phiên bản A/B/C, mỗi nhóm 5 người. Ghi số người hoàn thành trạm 2 và hỏi lý do từng người dừng lại. |
+| Với nguồn lực hiện tại, mình kể câu chuyện này trên social và đưa thương hiệu vào đâu? | Dùng chung tư liệu cho TikTok, Instagram và Threads. Thử đặt thương hiệu ở bảng NFC hoặc nhật ký tùy chọn để người chơi giữ được ảnh riêng. |
+
+**Chiều nay mình mong team thống nhất** phạm vi thử 3 trạm, cách đo và tính khả thi của các mốc bên dưới. Mình đề xuất bắt đầu 21/12, chạy thử nội bộ trước khi kết thúc tháng 12, tổ chức Pilot 02 ngày 09–10/01 và tổng kết ngày 14/02.
 
 **Dự kiến bắt đầu thứ Hai 21/12.** Mục tiêu là biết sau khi tự vẽ lên ảnh của mình, khách có muốn khám phá trạm thứ hai và doanh nghiệp có muốn mua một buổi trải nghiệm tương tự hay không.
 
@@ -83,3 +94,4 @@ Mỗi tuần dùng 2 tư liệu gốc, mỗi tư liệu chuyển thành 1 TikTok
 
 - 2026-12-17 · Codex · Lập lịch 8 tuần từ 21/12, bổ sung cách đo Pilot 02 và lịch social, lưu nguyên bản cũ trong archive.
 - 2026-12-17 · Codex · Điều chỉnh Pilot 02 còn 15 người, mỗi nhóm 5 người. Ghi nhận từng người và đối chiếu lý do đi tiếp.
+- 2026-12-17 · Codex · Thêm các câu hỏi và đề xuất của Đông cho buổi họp chiều 17/12.
