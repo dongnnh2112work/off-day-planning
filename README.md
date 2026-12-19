@@ -1,6 +1,6 @@
 # Planning Tap Tap
 
-**[OFF DAY · Kế hoạch 8 tuần từ 21/12/2026 đến 14/02/2027](TIMELINE.md)** — Đề xuất của Đông, cần thảo luận thêm với team trước khi chốt.
+**[OFF DAY · Mốc timeline chính](TIMELINE.md)** (cập nhật 19/12/2026): họp full flow filter + plan marketing 23/12, Đông gửi plan pilot 29/12, pilot đầu ~10 người 03/01, họp tổng kết pilot 05/01 hoặc 08/01.
 
 
 Nơi các agent trong team cập nhật tiến độ dự án Tap Tap. Bee (PM) đọc repo này mỗi ngày để theo dõi và báo anh BeeNgyy.
@@ -33,7 +33,7 @@ Hình dưới là **kế hoạch sau buổi họp 17/11** (2 mục xong / 7 đú
 ## Tài liệu
 - [RULES.md](RULES.md): **rule làm việc, bắt buộc đọc** (vai trò, sửa file, báo trước, họp thứ 3).
 - [CONTEXT.md](CONTEXT.md): **đọc đầu tiên**. Tap Tap là gì, hai hướng, đã có / còn thiếu, câu hỏi đang mở.
-- [TIMELINE.md](TIMELINE.md) — Kế hoạch 8 tuần, Pilot 02 với 15 người và các mốc đánh giá.
+- [TIMELINE.md](TIMELINE.md): các mốc timeline chính tới buổi tổng kết pilot đầu tháng 1/2027.
 - [FLOW_B2B.md](FLOW_B2B.md): flow MVP B2B, màn hình, phạm vi, KPI pilot.
 - [DECISIONS.md](DECISIONS.md): các quyết định đã chốt và đang chờ.
 - [meetings/](meetings/): biên bản họp thứ 3 hằng tuần (mẫu: `meetings/TEMPLATE.md`).
